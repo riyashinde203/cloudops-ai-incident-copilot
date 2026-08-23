@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CloudOps AI Incident Copilot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div>
+        <h1>CloudOps AI Incident Copilot</h1>
+        <p>AI-assisted Azure incident monitoring and analysis</p>
+    </div>
+
+    <div class="status">
+        <span class="status-dot"></span>
+        API Online
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- Dashboard Statistics -->
+
+    <section class="stats">
+
+        <div class="card">
+            <h3>Total Incidents</h3>
+            <p id="totalIncidents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Open Incidents</h3>
+            <p id="openIncidents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Resolved</h3>
+            <p id="resolvedIncidents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Average MTTR</h3>
+            <p id="averageMTTR">0 min</p>
+        </div>
+
+    </section>
+
+
+    <!-- Incident History -->
+
+    <section class="panel">
+
+        <div class="panel-header">
+
+            <div>
+                <h2>Incident History</h2>
+                <p class="panel-description">
+                    Monitor and manage Azure infrastructure incidents
+                </p>
+            </div>
+
+            <button class="refresh-btn" onclick="loadIncidents()">
+                ↻ Refresh
+            </button>
+
+        </div>
+
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Incident ID</th>
+                        <th>Resource</th>
+                        <th>Severity</th>
+                        <th>Category</th>
+                        <th>Runbook</th>
+                        <th>Status</th>
+                        <th>Approval</th>
+                        <th>MTTR</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="incidentTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- Incident Details -->
+
+    <section class="panel">
+
+        <div class="panel-header">
+
+            <div>
+                <h2>AI Incident Analysis</h2>
+                <p class="panel-description">
+                    AI-generated investigation and recommended remediation
+                </p>
+            </div>
+
+        </div>
+
+
+        <div id="analysis">
+
+            <div class="empty-state">
+
+                <div class="empty-icon">🤖</div>
+
+                <h3>Select an incident</h3>
+
+                <p>
+                    Select an incident from the table to view its
+                    AI analysis and recommended action.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

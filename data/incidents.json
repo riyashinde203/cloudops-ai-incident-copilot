@@ -1,0 +1,58 @@
+[
+  {
+    "id": "INC-1001",
+    "resource": "PROD-VM-01",
+    "resource_type": "Virtual Machine",
+    "alert": "CPU utilization exceeded 90%",
+    "metric": "CPU",
+    "value": 94,
+    "duration": "15 minutes",
+    "timestamp": "2026-08-20T14:30:00",
+    "status": "Open"
+  },
+  {
+    "id": "INC-1002",
+    "resource": "PROD-APP-01",
+    "resource_type": "App Service",
+    "alert": "HTTP 5xx errors increased",
+    "metric": "HTTP 500",
+    "value": 23,
+    "duration": "10 minutes",
+    "timestamp": "2026-08-20T14:40:00",
+    "status": "Open"
+  },
+  {
+    "id": "INC-1003",
+    "resource": "PROD-SQL-01",
+    "resource_type": "Azure SQL",
+    "alert": "Database connection failures increased",
+    "metric": "Connection Failures",
+    "value": 37,
+    "duration": "8 minutes",
+    "timestamp": "2026-08-20T14:50:00",
+    "status": "Open"
+  },
+  {
+    "id": "INC-1004",
+    "resource": "PROD-VM-02",
+    "resource_type": "Virtual Machine",
+    "alert": "Disk utilization exceeded 90%",
+    "metric": "Disk",
+    "value": 93,
+    "duration": "20 minutes",
+    "timestamp": "2026-08-20T15:00:00",
+    "status": "Open"
+  },
+  {
+    "id": "INC-1005",
+    "resource": "PROD-APP-02",
+    "resource_type": "App Service",
+    "alert": "Application response time increased",
+    "metric": "Response Time",
+    "value": 4200,
+    "unit": "milliseconds",
+    "duration": "12 minutes",
+    "timestamp": "2026-08-20T15:10:00",
+    "status": "Open"
+  }
+]

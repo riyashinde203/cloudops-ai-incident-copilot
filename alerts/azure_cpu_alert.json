@@ -1,0 +1,29 @@
+{
+  "schemaId": "AzureMonitorMetricAlert",
+  "data": {
+    "essentials": {
+      "alertId": "ALERT-1001",
+      "alertRule": "VM-CPU-High",
+      "severity": "Sev2",
+      "monitorCondition": "Fired",
+      "signalType": "Metric",
+      "monitoringService": "AzureMonitor",
+      "firedDateTime": "2026-08-20T19:00:00Z",
+      "description": "CPU utilization exceeded 90% for 15 minutes",
+      "targetResource": "/subscriptions/demo/resourceGroups/CloudOps/providers/Microsoft.Compute/virtualMachines/PROD-VM-01"
+    },
+    "alertContext": {
+      "condition": {
+        "allOf": [
+          {
+            "metricName": "Percentage CPU",
+            "metricValue": 94,
+            "operator": "GreaterThan",
+            "threshold": 90,
+            "timeAggregation": "Average"
+          }
+        ]
+      }
+    }
+  }
+}
